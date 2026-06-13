@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Breadcrumb -->
+<section class="py-3 bg-light border-bottom">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item">
+                    <a href="{{ url_for('home', lang=lang) }}" class="text-decoration-none">
+                        {{ t["nav_home"] }}
+                    </a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="{{ url_for('products', lang=lang) }}" class="text-decoration-none">
+                        {{ t["nav_products"] }}
+                    </a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="{{ url_for('products', lang=lang) }}" class="text-decoration-none">
+                        {{ category["name_" + lang] }}
+                    </a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    {{ product["name_" + lang] }}
+                </li>
+            </ol>
+        </nav>
+    </div>
+</section>
+
+<!-- Product Detail -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Image -->
+            <div class="col-md-6">
+                <div class="product-image-wrapper">
+                    <img src="{{ url_for('static', filename='images/products/' + product.image) }}"
+                         class="img-fluid rounded shadow"
+                         alt="{{ product['name_' + lang] }}"
+                         data-fallback="{{ product['name_' + lang] }}">
+                </div>
+            </div>
+
+            <!-- Info -->
+            <div class="col-md-6">
+                <span class="badge bg-primary mb-2">{{ category["name_" + lang] }}</span>
+                <h2 class="fw-bold mb-3">{{ product["name_" + lang] }}</h2>
+
+                <!-- Specs -->
+                <h5 class="fw-bold mt-4 mb-3">
+                    <i class="bi bi-list-check text-primary me-2"></i>
+                    {{ t["specs_title"] }}
+                </h5>
+                <div class="table-responsive">
+                    <table class="table table-bordered specs-table">
+                        <tbody>
+                            {% set specs_list = product["specs_" + lang].split("|") %}
+                            {% for spec in specs_list %}
+                            <tr>
+                                {% set parts = spec.split(":") %}
+                                <td class="fw-bold text-nowrap" style="width: 35%;">
+                                    {{ parts[0].strip() if parts[0] else "" }}
+                                </td>
+                                <td>{{ parts[1].strip() if parts|length > 1 else spec.strip() }}</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Description -->
+                <h5 class="fw-bold mt-4 mb-3">
+                    <i class="bi bi-file-text text-primary me-2"></i>
+                    {{ t["description_title"] }}
+                </h5>
+                <p class="text-muted" style="line-height: 1.8;">{{ product["desc_" + lang] }}</p>
+
+                <!-- Inquiry CTA -->
+                <a href="{{ url_for('contact', lang=lang, product=product.id) }}"
+                   class="btn btn-accent btn-lg mt-3 w-100">
+                    <i class="bi bi-send me-2"></i>{{ t["inquiry_title"] }}
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Hero -->
+<section class="hero d-flex align-items-center">
+    <div class="container text-center text-white">
+        <h1 class="display-4 fw-bold mb-3 animate-fade-in">
+            {{ t["hero_title"] }}
+        </h1>
+        <p class="lead mb-4 text-white-50 animate-fade-in-delay">
+            {{ t["hero_subtitle"] }}
+        </p>
+        <a href="{{ url_for('products', lang=lang) }}"
+           class="btn btn-accent btn-lg px-5 animate-fade-in-delay2">
+            {{ t["hero_cta"] }} <i class="bi bi-arrow-right ms-2"></i>
+        </a>
+    </div>
+</section>
+
+<!-- Features / Why Choose Us -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">{{ t["features_title"] }}</h2>
+        <div class="row g-4">
+            {% for f in company.features %}
+            <div class="col-md-4">
+                <div class="card h-100 border-0 text-center shadow-sm feature-card">
+                    <div class="card-body py-5">
+                        <i class="bi bi-{{ f.icon }} display-3 text-primary mb-3 d-block"></i>
+                        <h5 class="fw-bold">{{ f["title_" + lang] }}</h5>
+                        <p class="text-muted mb-0">{{ f["desc_" + lang] }}</p>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- Featured Products -->
+<section class="py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">{{ t["featured_title"] }}</h2>
+        <div class="row g-4">
+            {% for p in featured %}
+            <div class="col-md-3 col-6">
+                <div class="card h-100 border-0 shadow-sm product-card">
+                    <a href="{{ url_for('product_detail', lang=lang, product_id=p.id) }}">
+                        <div class="card-img-wrapper">
+                            <img src="{{ url_for('static', filename='images/products/' + p.image) }}"
+                                 class="card-img-top"
+                                 alt="{{ p['name_' + lang] }}"
+                                 data-fallback="{{ p['name_' + lang] }}">
+                        </div>
+                    </a>
+                    <div class="card-body text-center">
+                        <h6 class="card-title">{{ p["name_" + lang] }}</h6>
+                        <a href="{{ url_for('product_detail', lang=lang, product_id=p.id) }}"
+                           class="btn btn-outline-primary btn-sm mt-2">
+                            {{ t["view_detail"] }}
+                        </a>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<!-- CTA Banner -->
+<section class="cta-banner py-5 text-white text-center">
+    <div class="container">
+        <h3 class="fw-bold mb-3">{{ t["contact_cta"] }}</h3>
+        <p class="mb-4 text-white-50">{{ company["slogan_" + lang] }}</p>
+        <a href="{{ url_for('contact', lang=lang) }}"
+           class="btn btn-accent btn-lg px-5">
+            <i class="bi bi-envelope-paper me-2"></i>{{ t["nav_contact"] }}
+        </a>
+    </div>
+</section>
+
+{% endblock %}

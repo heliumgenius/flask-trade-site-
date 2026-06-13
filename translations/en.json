@@ -1,0 +1,41 @@
+{
+  "nav_home": "Home",
+  "nav_products": "Products",
+  "nav_about": "About Us",
+  "nav_contact": "Contact",
+
+  "hero_title": "Precision Manufacturing Solutions",
+  "hero_subtitle": "CNC Machining Centers, CNC Lathes & EDM Machines for Global Industry",
+  "hero_cta": "View Products",
+
+  "featured_title": "Featured Products",
+  "features_title": "Why Choose Us",
+  "about_title": "About Us",
+
+  "contact_title": "Contact Us",
+  "contact_cta": "Get a Quote",
+
+  "inquiry_title": "Send Inquiry",
+  "inquiry_name": "Your Name",
+  "inquiry_company": "Company Name",
+  "inquiry_email": "Email Address",
+  "inquiry_phone": "Phone Number",
+  "inquiry_product": "Product of Interest",
+  "inquiry_message": "Message",
+  "inquiry_submit": "Send Inquiry",
+  "inquiry_success": "Thank you! Your inquiry has been received. We will contact you within 24 hours.",
+  "inquiry_required_hint": "Required",
+
+  "specs_title": "Specifications",
+  "description_title": "Description",
+  "related_title": "Related Products",
+  "category_description": "Category",
+
+  "footer_rights": "All Rights Reserved.",
+  "view_detail": "View Details",
+  "lang_switch": "中文",
+
+  "not_found_title": "Page Not Found",
+  "not_found_text": "The page you are looking for does not exist.",
+  "back_home": "Back to Home"
+}

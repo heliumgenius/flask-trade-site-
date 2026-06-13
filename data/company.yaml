@@ -1,0 +1,40 @@
+name_zh: 华鑫精密机械有限公司
+name_en: Huaxin Precision Machinery Co., Ltd.
+
+slogan_zh: 精密制造，全球信赖
+slogan_en: Precision Manufacturing, Globally Trusted
+
+about_zh: >
+  华鑫精密机械成立于2010年，专注于CNC加工中心、数控车床等
+  高端装备制造。产品远销欧美、东南亚等30多个国家和地区，
+  服务客户超过500家。公司通过ISO 9001:2015质量管理体系认证，
+  拥有20多项国家专利技术。
+about_en: >
+  Founded in 2010, Huaxin Precision Machinery specializes in
+  CNC machining centers, CNC lathes, and other high-end equipment.
+  Products are exported to 30+ countries across Europe, America,
+  and Southeast Asia. ISO 9001:2015 certified with 20+ national patents.
+
+features:
+  - icon: gear
+    title_zh: 高精度
+    title_en: High Precision
+    desc_zh: 定位精度达±0.002mm，满足最严苛的加工需求
+    desc_en: Positioning accuracy up to ±0.002mm for the most demanding tasks
+  - icon: shield-check
+    title_zh: 品质认证
+    title_en: Certified Quality
+    desc_zh: ISO 9001:2015 国际质量管理体系认证
+    desc_en: ISO 9001:2015 international quality management certified
+  - icon: globe2
+    title_zh: 全球服务
+    title_en: Global Service
+    desc_zh: 海外服务网点覆盖20+国家，48小时快速响应
+    desc_en: Service network in 20+ countries, 48-hour response
+
+contact:
+  address_zh: 广东省东莞市长安镇工业大道88号
+  address_en: "No.88 Industrial Ave, Chang'an, Dongguan, Guangdong, China"
+  phone: "+86 769 8888 6666"
+  email: info@huaxin-cnc.com
+  website: www.huaxin-cnc.com

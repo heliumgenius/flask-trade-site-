@@ -1,0 +1,41 @@
+{
+  "nav_home": "首页",
+  "nav_products": "产品中心",
+  "nav_about": "关于我们",
+  "nav_contact": "联系我们",
+
+  "hero_title": "精密制造解决方案",
+  "hero_subtitle": "为全球工业提供CNC加工中心、数控车床与电火花设备",
+  "hero_cta": "查看产品",
+
+  "featured_title": "精选产品",
+  "features_title": "我们的优势",
+  "about_title": "关于我们",
+
+  "contact_title": "联系我们",
+  "contact_cta": "获取报价",
+
+  "inquiry_title": "发送询盘",
+  "inquiry_name": "您的姓名",
+  "inquiry_company": "公司名称",
+  "inquiry_email": "邮箱地址",
+  "inquiry_phone": "联系电话",
+  "inquiry_product": "感兴趣的产品",
+  "inquiry_message": "留言内容",
+  "inquiry_submit": "发送询盘",
+  "inquiry_success": "感谢您的询盘！我们将在24小时内与您联系。",
+  "inquiry_required_hint": "必填",
+
+  "specs_title": "规格参数",
+  "description_title": "产品描述",
+  "related_title": "相关产品",
+  "category_description": "产品分类",
+
+  "footer_rights": "版权所有。",
+  "view_detail": "查看详情",
+  "lang_switch": "English",
+
+  "not_found_title": "页面未找到",
+  "not_found_text": "您查找的页面不存在。",
+  "back_home": "返回首页"
+}

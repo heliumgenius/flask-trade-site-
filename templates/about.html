@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Page Header -->
+<section class="page-header py-5">
+    <div class="container text-center text-white">
+        <h1 class="display-5 fw-bold">{{ t["about_title"] }}</h1>
+        <p class="lead text-white-50">{{ company["slogan_" + lang] }}</p>
+    </div>
+</section>
+
+<!-- Company Story -->
+<section class="py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h4 class="fw-bold mb-4">{{ company["name_" + lang] }}</h4>
+                <p class="lead text-muted" style="line-height: 1.8;">
+                    {{ company["about_" + lang] }}
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features -->
+<section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">{{ t["features_title"] }}</h2>
+        <div class="row g-4">
+            {% for f in company.features %}
+            <div class="col-md-4">
+                <div class="card h-100 border-0 text-center shadow-sm feature-card">
+                    <div class="card-body py-5">
+                        <i class="bi bi-{{ f.icon }} display-3 text-primary mb-3 d-block"></i>
+                        <h5 class="fw-bold">{{ f["title_" + lang] }}</h5>
+                        <p class="text-muted mb-0">{{ f["desc_" + lang] }}</p>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+{% endblock %}

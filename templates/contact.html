@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!-- Page Header -->
+<section class="page-header py-5">
+    <div class="container text-center text-white">
+        <h1 class="display-5 fw-bold">{{ t["contact_title"] }}</h1>
+        <p class="lead text-white-50">{{ t["contact_cta"] }}</p>
+    </div>
+</section>
+
+<!-- Contact Form + Info -->
+<section class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <!-- Form -->
+            <div class="col-lg-7">
+                <h4 class="fw-bold mb-4">{{ t["inquiry_title"] }}</h4>
+
+                {% if error %}
+                <div class="alert alert-danger" role="alert">
+                    <i class="bi bi-exclamation-triangle me-2"></i>{{ error }}
+                </div>
+                {% endif %}
+
+                <form method="post" novalidate>
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <label for="name" class="form-label">
+                                {{ t["inquiry_name"] }} <span class="text-danger">*</span>
+                            </label>
+                            <input type="text" id="name" name="name"
+                                   class="form-control" required
+                                   placeholder="{{ t['inquiry_name'] }}">
+                        </div>
+                        <div class="col-sm-6">
+                            <label for="company" class="form-label">
+                                {{ t["inquiry_company"] }}
+                            </label>
+                            <input type="text" id="company" name="company"
+                                   class="form-control"
+                                   placeholder="{{ t['inquiry_company'] }}">
+                        </div>
+                        <div class="col-sm-6">
+                            <label for="email" class="form-label">
+                                {{ t["inquiry_email"] }} <span class="text-danger">*</span>
+                            </label>
+                            <input type="email" id="email" name="email"
+                                   class="form-control" required
+                                   placeholder="email@company.com">
+                        </div>
+                        <div class="col-sm-6">
+                            <label for="phone" class="form-label">
+                                {{ t["inquiry_phone"] }}
+                            </label>
+                            <input type="tel" id="phone" name="phone"
+                                   class="form-control"
+                                   placeholder="+86 123 4567 8900">
+                        </div>
+                        <div class="col-12">
+                            <label for="product" class="form-label">
+                                {{ t["inquiry_product"] }}
+                            </label>
+                            <input type="text" id="product" name="product"
+                                   class="form-control"
+                                   value="{{ selected_product }}"
+                                   placeholder="{{ t['inquiry_product'] }}">
+                        </div>
+                        <div class="col-12">
+                            <label for="message" class="form-label">
+                                {{ t["inquiry_message"] }} <span class="text-danger">*</span>
+                            </label>
+                            <textarea id="message" name="message" rows="5"
+                                      class="form-control" required
+                                      placeholder="{{ t['inquiry_message'] }}"></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-accent btn-lg px-5">
+                                <i class="bi bi-send me-2"></i>{{ t["inquiry_submit"] }}
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Company Info -->
+            <div class="col-lg-5">
+                <div class="card border-0 bg-light p-4 sticky-sidebar">
+                    <h5 class="fw-bold mb-4">{{ company["name_" + lang] }}</h5>
+                    <hr>
+                    <div class="mb-3">
+                        <p class="mb-2">
+                            <i class="bi bi-geo-alt text-primary me-2"></i>
+                            {{ company.contact["address_" + lang] }}
+                        </p>
+                        <p class="mb-2">
+                            <i class="bi bi-telephone text-primary me-2"></i>
+                            <a href="tel:{{ company.contact.phone }}" class="text-decoration-none">
+                                {{ company.contact.phone }}
+                            </a>
+                        </p>
+                        <p class="mb-2">
+                            <i class="bi bi-envelope text-primary me-2"></i>
+                            <a href="mailto:{{ company.contact.email }}" class="text-decoration-none">
+                                {{ company.contact.email }}
+                            </a>
+                        </p>
+                        <p class="mb-0">
+                            <i class="bi bi-globe text-primary me-2"></i>
+                            <a href="https://{{ company.contact.website }}"
+                               class="text-decoration-none" target="_blank">
+                                {{ company.contact.website }}
+                            </a>
+                        </p>
+                    </div>
+                    <hr>
+                    <p class="small text-muted mb-0">
+                        {{ company["slogan_" + lang] }}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,145 @@
+categories:
+  - id: cnc
+    name_zh: CNC 加工中心
+    name_en: CNC Machining Centers
+    description_zh: 高精度数控加工设备，适用于模具、汽车零部件、航空航天等领域
+    description_en: High-precision CNC equipment for mold, automotive, aerospace industries
+    products:
+      - id: vmc-850
+        name_zh: 立式加工中心 VMC-850
+        name_en: Vertical Machining Center VMC-850
+        image: vmc-850.jpg
+        specs_zh: "工作台: 1000×500mm | X/Y/Z行程: 850/550/600mm | 主轴转速: 12000rpm | 定位精度: ±0.003mm"
+        specs_en: "Table: 1000×500mm | X/Y/Z Travel: 850/550/600mm | Spindle: 12000rpm | Accuracy: ±0.003mm"
+        desc_zh: >
+          三轴线轨立式加工中心，高速高精，适用于模具、五金零件批量加工。
+          标配BT40主轴12000rpm，可选配第四轴旋转工作台。
+        desc_en: >
+          3-axis linear guide VMC for high-speed precision machining of molds
+          and metal parts. BT40 12000rpm spindle standard, 4th axis optional.
+
+      - id: hmc-630
+        name_zh: 卧式加工中心 HMC-630
+        name_en: Horizontal Machining Center HMC-630
+        image: hmc-630.jpg
+        specs_zh: "工作台: 630×630mm | 主轴: BT50/6000rpm | 刀库: 60把 | 定位精度: ±0.002mm"
+        specs_en: "Table: 630×630mm | Spindle: BT50/6000rpm | Tool Mag: 60 | Accuracy: ±0.002mm"
+        desc_zh: >
+          卧式加工中心，适合箱体类零件高效加工。双工作台交换系统，
+          节拍时间缩短40%。标配60把刀库，可扩展至120把。
+        desc_en: >
+          HMC designed for high-efficiency box-type part machining. Dual
+          pallet system reduces cycle time by 40%. 60-tool magazine, expandable to 120.
+
+      - id: 5ax-800
+        name_zh: 五轴联动加工中心 5AX-800
+        name_en: 5-Axis Machining Center 5AX-800
+        image: 5ax-800.jpg
+        specs_zh: "行程: 800×700×600mm | A轴: ±120° | C轴: 360° | 主轴: 18000rpm"
+        specs_en: "Travel: 800×700×600mm | A-axis: ±120° | C-axis: 360° | Spindle: 18000rpm"
+        desc_zh: >
+          五轴联动加工中心，一次装夹完成复杂曲面加工。适用于
+          航空航天叶轮、医疗植入物、精密模具等高难度零件加工。
+        desc_en: >
+          5-axis simultaneous machining center for complex surface
+          operations in one setup. Ideal for aerospace impellers,
+          medical implants, and precision molds.
+
+      - id: gantry-2015
+        name_zh: 龙门加工中心 Gantry-2015
+        name_en: Gantry Machining Center Gantry-2015
+        image: gantry-2015.jpg
+        specs_zh: "加工范围: 2000×1500×800mm | 主轴功率: 22kW | 承重: 5000kg"
+        specs_en: "Working Range: 2000×1500×800mm | Spindle Power: 22kW | Load: 5000kg"
+        desc_zh: >
+          大型龙门加工中心，适用于大型模具、结构件、精密零件加工。
+          标配全闭环光栅尺反馈，确保长期加工精度稳定。
+        desc_en: >
+          Large gantry machining center for large molds, structural parts,
+          and precision components. Full closed-loop linear scale feedback.
+
+      - id: speed-v9
+        name_zh: 高速雕铣机 Speed-V9
+        name_en: High-Speed Engraving Machine Speed-V9
+        image: speed-v9.jpg
+        specs_zh: "主轴转速: 30000rpm | 行程: 900×600×400mm | 精度: ±0.005mm"
+        specs_en: "Spindle: 30000rpm | Travel: 900×600×400mm | Accuracy: ±0.005mm"
+        desc_zh: >
+          高速雕铣机，适用于精密模具铜电极、石墨电极加工。
+          标配HSK E40高速主轴，加工表面光洁度达Ra0.4。
+        desc_en: >
+          High-speed engraving for copper/graphite electrodes.
+          HSK E40 spindle standard, surface finish up to Ra0.4.
+
+  - id: lathe
+    name_zh: 数控车床
+    name_en: CNC Lathes
+    description_zh: 高精度数控车削设备，适用于轴类、盘类零件加工
+    description_en: High-precision CNC turning equipment for shafts and discs
+    products:
+      - id: cl-36
+        name_zh: 斜床身数控车床 CL-36
+        name_en: Slant Bed CNC Lathe CL-36
+        image: cl-36.jpg
+        specs_zh: "最大回转直径: 360mm | 加工长度: 600mm | 主轴: 4500rpm | 定位精度: ±0.002mm"
+        specs_en: "Max Swing: 360mm | Turning Length: 600mm | Spindle: 4500rpm | Accuracy: ±0.002mm"
+        desc_zh: >
+          45° 斜床身设计，排屑顺畅，机床刚性优异。
+          标配8工位刀塔，可选配12工位动力刀塔实现车铣复合。
+        desc_en: >
+          45° slant bed design for smooth chip evacuation and superior
+          rigidity. 8-station turret standard, 12-station live tooling optional.
+
+      - id: ckl-50
+        name_zh: 大型数控车床 CKL-50
+        name_en: Heavy-Duty CNC Lathe CKL-50
+        image: ckl-50.jpg
+        specs_zh: "最大回转直径: 500mm | 加工长度: 1500mm | 主轴功率: 15kW | 承重: 1000kg"
+        specs_en: "Max Swing: 500mm | Turning Length: 1500mm | Spindle: 15kW | Load: 1000kg"
+        desc_zh: >
+          大功率主轴，适合重型切削加工。采用高强度铸铁床身，
+          整体结构刚性强，适用于大型轴类零件的粗精加工。
+        desc_en: >
+          High-power spindle for heavy-duty cutting. High-strength
+          cast iron bed for maximum rigidity. Ideal for large shaft
+          roughing and finishing.
+
+      - id: swiss-20
+        name_zh: 走心式数控车床 Swiss-20
+        name_en: Swiss-Type CNC Lathe Swiss-20
+        image: swiss-20.jpg
+        specs_zh: "最大棒料直径: 20mm | 主轴转速: 8000rpm | 动力刀具: 6把"
+        specs_en: "Max Bar Dia: 20mm | Spindle: 8000rpm | Live Tools: 6"
+        desc_zh: >
+          走心式数控车床，适合精密细长轴类零件加工。
+          配备动力刀具和背主轴，可一次装夹完成复杂零件加工。
+        desc_en: >
+          Swiss-type lathe for precision long-shaft parts. Equipped
+          with live tools and subspindle for complex parts in one setup.
+
+      - id: vt-1600
+        name_zh: 立式数控车床 VT-1600
+        name_en: Vertical CNC Lathe VT-1600
+        image: vt-1600.jpg
+        specs_zh: "最大加工直径: 1600mm | 工作台承重: 8000kg | 主轴功率: 37kW"
+        specs_en: "Max Turning Dia: 1600mm | Table Load: 8000kg | Spindle: 37kW"
+        desc_zh: >
+          立式数控车床，适用于大型盘类、轮毂类零件的加工。
+          工作台直径1200mm，可加工直径1600mm的大型工件。
+        desc_en: >
+          Vertical CNC lathe for large disc and wheel parts.
+          1200mm table diameter, handles workpieces up to 1600mm.
+
+      - id: multi-t562
+        name_zh: 车铣复合加工中心 Multi-T562
+        name_en: Multi-Tasking Machine Multi-T562
+        image: multi-t562.jpg
+        specs_zh: "主轴: 4500rpm | 副主轴: 6000rpm | Y轴行程: ±50mm | 刀具: 40把"
+        specs_en: "Main Spindle: 4500rpm | Sub Spindle: 6000rpm | Y-axis: ±50mm | Tools: 40"
+        desc_zh: >
+          高精度车铣复合加工中心，具备C/Y轴和动力刀具功能，
+          可在一次装夹中完成全部加工工序，大幅缩短生产周期。
+        desc_en: >
+          High-precision multi-tasking machine with C/Y-axis and
+          live tooling. Complete parts in one setup, dramatically
+          reducing production lead times.
